@@ -1,0 +1,29 @@
+aid: judgeip-com
+name: JudgeIP
+description: 'JudgeIP is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/judgeip-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-12'
+modified: '2026-12-12'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://judgeip.com
+- type: Documentation
+  url: https://judgeip.com/api-docs
+x-submission-notes: 'Free IP purity/risk API, no key required. Remote MCP server at https://judgeip.com/mcp
+  (Streamable HTTP, tools: check_ip, compare_ips, scoring_rules). Listed in the official MCP Registry
+  as io.github.'
+x-submission-probe: root 200, invented path 404, docs 200
