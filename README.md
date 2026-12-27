@@ -66,21 +66,46 @@
 
 JudgeIP provides free, key‑less IP purity and risk assessment APIs. Users can query their own IP or any target IP via simple HTTP GET endpoints to receive plain‑text, JSON, or detailed reports including ASN, location, network type, proxy/VPN detection, blacklist status, and risk scoring. The service aggregates data from multiple public sources such as ipapi.is, ipquery.io, proxycheck.io, RIPEstat, Shodan, and Cloudflare, and offers an MCP JSON‑RPC endpoint for AI agents. No authentication is required, making it suitable for scripts, CLI tools, and integration into AI workflows.
 
-**Areas:** Company · IP · Purity · Risk · API · Free
+**Areas:** Company · IP · Purity · Risk Management · Free
 
 ## JudgeIP on APIs.io
 
 Everything profiled for JudgeIP is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/judgeip-com/](https://apis.io/providers/judgeip-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (21)
+
+- [JudgeIP MCP](https://apis.io/apis/judgeip-com/judgeip-mcp/) — MCP JSON-RPC endpoint for AI agents.
+- [JudgeIP Badge API](https://apis.io/apis/judgeip-com/judgeip-com-badge-api/) — The Badge API from JudgeIP, for badge.
+- [JudgeIP Card.svg API](https://apis.io/apis/judgeip-com/judgeip-com-card-svg-api/) — The Card.svg API from JudgeIP, for card.svg.
+- [JudgeIP Cloudflare API](https://apis.io/apis/judgeip-com/judgeip-com-cloudflare-api/) — The Cloudflare API from JudgeIP, for cloudflare.
+- [JudgeIP Compare API](https://apis.io/apis/judgeip-com/judgeip-com-compare-api/) — The Compare API from JudgeIP, for compare.
+- [JudgeIP Dnsleak API](https://apis.io/apis/judgeip-com/judgeip-com-dnsleak-api/) — The Dnsleak API from JudgeIP, for dnsleak.
+- [JudgeIP Env Check API](https://apis.io/apis/judgeip-com/judgeip-com-env-check-api/) — The Env Check API from JudgeIP, for env check.
+- [JudgeIP Geo API](https://apis.io/apis/judgeip-com/judgeip-com-geo-api/) — The Geo API from JudgeIP, for geo.
+- [JudgeIP Ip API](https://apis.io/apis/judgeip-com/judgeip-com-ip-api/) — The Ip API from JudgeIP, for ip.
+- [JudgeIP Ip Lookup API](https://apis.io/apis/judgeip-com/judgeip-com-ip-lookup-api/) — The Ip Lookup API from JudgeIP, for ip lookup.
+- [JudgeIP Ipinfo API](https://apis.io/apis/judgeip-com/judgeip-com-ipinfo-api/) — The Ipinfo API from JudgeIP, for ipinfo.
+- [JudgeIP JSON API](https://apis.io/apis/judgeip-com/judgeip-com-json-api/) — The Json API from JudgeIP, for json.
+- [JudgeIP JudgeIP API](https://apis.io/apis/judgeip-com/judgeip-com-judgeip-api-api/) — The JudgeIP API API from JudgeIP, for judgeip api.
+- [JudgeIP MCP API](https://apis.io/apis/judgeip-com/judgeip-com-mcp-api/) — The Mcp API from JudgeIP, for mcp.
+- [JudgeIP Ping API](https://apis.io/apis/judgeip-com/judgeip-com-ping-api/) — The Ping API from JudgeIP, for ping.
+- [JudgeIP Platforms API](https://apis.io/apis/judgeip-com/judgeip-com-platforms-api/) — The Platforms API from JudgeIP, for platforms.
+- [JudgeIP Shield Stats API](https://apis.io/apis/judgeip-com/judgeip-com-shield-stats-api/) — The Shield Stats API from JudgeIP, for shield stats.
+- [JudgeIP Source Stats API](https://apis.io/apis/judgeip-com/judgeip-com-source-stats-api/) — The Source Stats API from JudgeIP, for source stats.
+- [JudgeIP Stats API](https://apis.io/apis/judgeip-com/judgeip-com-stats-api/) — The Stats API from JudgeIP, for stats.
+- [JudgeIP Status API](https://apis.io/apis/judgeip-com/judgeip-com-status-api/) — The Status API from JudgeIP, for status.
+- [JudgeIP Verdict API](https://apis.io/apis/judgeip-com/judgeip-com-verdict-api/) — The Verdict API from JudgeIP, for verdict.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [JudgeIP Domain Security](https://apis.io/security/judgeip-com/judgeip-com-domain-security/)
+- [JudgeIP Vulnerability Disclosure](https://apis.io/security/judgeip-com/judgeip-com-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -102,30 +127,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 20.6** — emerging · rubric 0.30.0 · scored 2026-12-12
+**Kin Score 39.3** — developing · rubric 0.30.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 55.4 |
-| Contract quality | 0.0 |
+| Discoverability | 83.9 |
+| Contract quality | 49.1 |
 | Contract governance | 0.0 |
-| Operational transparency | 14.3 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 23.1 |
-| Access clarity | 48.5 |
+| Access clarity | 51.1 |
 
-**Agent readiness 7.3** — agent-aware
+**Agent readiness 29.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
+| Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
-| Rate Limit Signal | — |
+| Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
@@ -137,14 +162,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/judgeip-com/](https://apis.io/providers/judgeip-com/).
 
